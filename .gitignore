@@ -1,0 +1,10 @@
+.sbrew/user.yaml
+.sbrew.tmp
+.sbrew.bak
+.cache
+.vs
+# No se publican: letra y assets de terceros
+*.lrc
+lyrics.json
+translation.txt
+.vscode
